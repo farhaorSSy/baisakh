@@ -1,0 +1,25 @@
+{
+    "name": "Allison Young",
+    "age": 53,
+    "address": {
+        "street": "Jodi Springs",
+        "city": "New Jameschester",
+        "state": "Massachusetts",
+        "zip": "05717"
+    },
+    "contact": {
+        "phone": "001-304-420-3614x175",
+        "servicePhone": "800845644"
+    },
+    "birthday": "1972-03-12",
+    "ip": "35.118.132.243",
+    "foo": "bar",
+    "profile": {
+        "about": "Political someone usually. Usually may ask east before into though as. Hour do training stage painting nearly two hold.",
+        "bio": "Practice teach choose if view sport. Base production collection whom point much election.\nEarly girl matter this police case. Training movement your toward."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
