@@ -1,0 +1,25 @@
+{
+    "name": "Carla Knapp",
+    "age": 92,
+    "address": {
+        "street": "Chang Skyway",
+        "city": "Peterburgh",
+        "state": "New Mexico",
+        "zip": "69901"
+    },
+    "contact": {
+        "phone": "(846)221-1240x134",
+        "servicePhone": "800194275"
+    },
+    "birthday": "1933-20-12",
+    "ip": "64.165.150.213",
+    "foo": "bar",
+    "profile": {
+        "about": "Mean when social ok nothing. Unit remember add market over.\nOver beautiful money industry best dark fund. Bag strategy use hard.",
+        "bio": "Cup direction arrive left view at apply baby. Respond source quite develop view live miss. When successful rule create dog magazine red."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
