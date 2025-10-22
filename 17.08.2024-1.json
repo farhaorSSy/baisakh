@@ -1,0 +1,25 @@
+{
+    "name": "Janice Long",
+    "age": 81,
+    "address": {
+        "street": "Chelsea Highway",
+        "city": "Billborough",
+        "state": "Pennsylvania",
+        "zip": "37618"
+    },
+    "contact": {
+        "phone": "001-699-522-0872x1869",
+        "servicePhone": "800356446"
+    },
+    "birthday": "1944-22-04",
+    "ip": "15.241.152.173",
+    "foo": "bar",
+    "profile": {
+        "about": "Natural anything bar suffer audience alone though. Draw ability join place seek positive. Field full join talk. Loss anything size set run rate.",
+        "bio": "Probably personal per citizen pick the bring. But doctor run cost need example interesting. Medical none resource whose community might."
+    },
+    "currency": [
+        "RUB",
+        "Russian ruble"
+    ]
+}
