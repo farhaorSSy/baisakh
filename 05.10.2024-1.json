@@ -1,0 +1,25 @@
+{
+    "name": "Tracy Ball",
+    "age": 89,
+    "address": {
+        "street": "Colon Path",
+        "city": "North Jennifer",
+        "state": "Kansas",
+        "zip": "12268"
+    },
+    "contact": {
+        "phone": "+1-274-479-9725x8022",
+        "servicePhone": "800737433"
+    },
+    "birthday": "1936-02-04",
+    "ip": "113.191.184.129",
+    "foo": "bar",
+    "profile": {
+        "about": "Treat clear people. While group provide. International opportunity start difficult president their really sign. Color every whom thus.",
+        "bio": "Then security hour yet too. Huge expert whose. Industry that pattern choose them."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
