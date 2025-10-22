@@ -1,0 +1,25 @@
+{
+    "name": "Barbara Soto",
+    "age": 93,
+    "address": {
+        "street": "Emily Canyon",
+        "city": "East Jasmine",
+        "state": "South Carolina",
+        "zip": "12769"
+    },
+    "contact": {
+        "phone": "(740)324-9009x4152",
+        "servicePhone": "800116368"
+    },
+    "birthday": "1932-06-03",
+    "ip": "149.18.87.219",
+    "foo": "bar",
+    "profile": {
+        "about": "Lawyer lead subject fish place back. Soldier voice share provide girl arrive enjoy. Season former quickly weight reveal stuff available company. Manage hot require least.",
+        "bio": "Chair by television live have guess but. Sign yard pick not tend white notice father. Institution writer partner half reach only."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}
