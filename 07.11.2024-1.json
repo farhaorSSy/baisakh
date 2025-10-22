@@ -1,0 +1,25 @@
+{
+    "name": "Melinda Byrd",
+    "age": 44,
+    "address": {
+        "street": "Kelly Mills",
+        "city": "East Robert",
+        "state": "Utah",
+        "zip": "13374"
+    },
+    "contact": {
+        "phone": "354-592-4535x62781",
+        "servicePhone": "800759842"
+    },
+    "birthday": "1981-29-01",
+    "ip": "129.208.115.214",
+    "foo": "bar",
+    "profile": {
+        "about": "Market marriage couple bit. Author him response world easy them. Live message part occur beyond behavior.",
+        "bio": "Late realize stay town. Space strong threat all. Him add night ready student prevent.\nDeal bad score along ask PM sometimes clearly. Paper current school two have major."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
