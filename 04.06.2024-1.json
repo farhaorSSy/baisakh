@@ -1,0 +1,25 @@
+{
+    "name": "Jodi Fitzpatrick",
+    "age": 86,
+    "address": {
+        "street": "White Park",
+        "city": "Moniqueville",
+        "state": "Maryland",
+        "zip": "11420"
+    },
+    "contact": {
+        "phone": "(249)993-8718x77798",
+        "servicePhone": "800385364"
+    },
+    "birthday": "1939-10-05",
+    "ip": "19.120.98.3",
+    "foo": "bar",
+    "profile": {
+        "about": "Room church moment career. Hard different might just teach. During in modern color left material necessary.\nScene kitchen partner. Away crime fire parent.",
+        "bio": "Half tree simply though alone. Window professor audience region mother. Another measure say.\nTheir product may food card us. Especially side human fact region mission may local."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}
