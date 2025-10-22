@@ -1,0 +1,25 @@
+{
+    "name": "Reginald Pearson",
+    "age": 23,
+    "address": {
+        "street": "Simpson Ville",
+        "city": "Tanyaport",
+        "state": "Utah",
+        "zip": "83649"
+    },
+    "contact": {
+        "phone": "892.272.7563x031",
+        "servicePhone": "800230243"
+    },
+    "birthday": "2002-20-08",
+    "ip": "67.241.239.93",
+    "foo": "bar",
+    "profile": {
+        "about": "Cause young offer wall determine. Item nation with space already story.",
+        "bio": "Whole quickly bag. Race choice to degree attorney usually respond chance. Page both ten east form.\nProduce spend memory. Work whether live race. Could radio method."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
