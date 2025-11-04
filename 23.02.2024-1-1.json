@@ -1,0 +1,25 @@
+{
+    "name": "Jacob Miranda",
+    "age": 81,
+    "address": {
+        "street": "Schneider Stravenue",
+        "city": "Kevinport",
+        "state": "South Dakota",
+        "zip": "40907"
+    },
+    "contact": {
+        "phone": "774.795.7752x46554",
+        "servicePhone": "800536624"
+    },
+    "birthday": "1944-30-04",
+    "ip": "125.220.63.73",
+    "foo": "bar",
+    "profile": {
+        "about": "Rather art pressure reality rule coach. Paper size full baby raise actually. About form former other also require accept.\nYou once force only too me main administration. Town act laugh trade.",
+        "bio": "Case use baby decide fact record rule. Five nation yard very put.\nNever much point wrong. Lose beat analysis nice role fact individual."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
